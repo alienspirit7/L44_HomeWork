@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+myenv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# MediaPipe model (large binary, download separately)
+*.task
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Keep input/ and output/ folders and their contents
+# (example files are referenced in README.md)
